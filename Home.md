@@ -1,0 +1,41 @@
+Welcome to the Learning Ressoures wiki!
+
+## Unsorted websites / Misc
+* [Python Tutor - VISUALIZE CODE AND GET LIVE HELP](http://pythontutor.com)
+* [Pretty Printed Youtube channel](https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ)
+* [Realpython Tutorials](https://realpython.com)
+* [programiz: "Learn Python Programming - The Definitive Guide"](https://www.programiz.com/python-programming)
+* [Build Web Apps with Nothing but Python](https://anvil.works)
+
+## Gamified Learning
+* [Codewars](https://www.codewars.com)
+* [Codecombat](https://codecombat.com)
+* [Checkio](https://checkio.org)
+
+## Books
+* Automate the boring stuff ([free ebook](https://automatetheboringstuff.com/))
+* Head first Python (book)
+* Learn Python the hard way (book)
+* Fluent Python (book)
+* (Many more books, ask Johan about it)
+
+## Podcasts
+* [Talk python to me](https://talkpython.fm) (more abstract, higher level stuff)
+
+## Problems/Puzzles
+* [Project Euler - Mathematical problems/challenges](https://projecteuler.net)
+* [w3resource Python](https://www.w3resource.com/python-exercises)
+* [practicepython](http://www.practicepython.org)
+
+## Online Development environments and hosting
+* [Repl.it](https://repl.it/languages/python3)
+* [Google Colabs (Free online Jupyter Notebooks)](http://colab.research.google.com)
+* [Codinground](http://www.tutorialspoint.com/codingground.htm)
+* [Codenvy - Cloud Workspaces For Dev Teams](https://www.codenvy.com)
+* [Pythonanywhere](Host, run, and code Python in the cloud!]https://www.pythonanywhere.com)
+
+## Paid online courses
+* [prettyprinted video courses](http://prettyprinted.com)
+* [Udemy - The Complete Python 3 Course: Beginner to Advanced!](https://www.udemy.com/python-complete)
+* [DataCamp - Learn Data Science Online](https://www.datacamp.com)
+* [DataQuest - Learn Data Science Online](https://www.dataquest.io)
