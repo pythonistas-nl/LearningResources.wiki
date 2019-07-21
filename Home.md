@@ -24,6 +24,7 @@ Welcome to the Learning Ressoures wiki!
 * [Talk python to me](https://talkpython.fm) (more abstract, higher level stuff)
 
 ## Problems/Puzzles
+* [Advent of Code - A challenging advent calender](https://adventofcode.com)
 * [Project Euler - Mathematical problems/challenges](https://projecteuler.net)
 * [w3resource Python](https://www.w3resource.com/python-exercises)
 * [practicepython](http://www.practicepython.org)
