@@ -34,6 +34,7 @@ Welcome to the Learning Ressoures wiki!
 * [Codinground](http://www.tutorialspoint.com/codingground.htm)
 * [Codenvy - Cloud Workspaces For Dev Teams](https://www.codenvy.com)
 * [Pythonanywhere](Host, run, and code Python in the cloud!]https://www.pythonanywhere.com)
+* [Drag and drop coding with blockly](https://hourofpython.trinket.io/from-blocks-to-code-with-trinket#/blocks/dragging-and-dropping)
 
 ## Paid online courses
 * [prettyprinted video courses](http://prettyprinted.com)
