@@ -29,6 +29,7 @@ Welcome to the Learning Ressoures wiki!
 * [w3resource Python](https://www.w3resource.com/python-exercises)
 * [Advent of Code - A challenging advent calender](https://adventofcode.com)
 * [practicepython](http://www.practicepython.org)
+* [Exercises we solved in our meetup](https://github.com/pythonistas-nl/assignments/tree/master)
 
 ## Online Development environments and hosting
 * [Repl.it](https://repl.it/languages/python3)
