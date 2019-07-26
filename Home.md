@@ -2,7 +2,6 @@ Welcome to the Learning Ressoures wiki!
 
 ## Unsorted websites / Misc
 * [Python Tutor - VISUALIZE CODE AND GET LIVE HELP](http://pythontutor.com)
-* [Pretty Printed Youtube channel](https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ)
 * [Realpython Tutorials](https://realpython.com)
 * [programiz: "Learn Python Programming - The Definitive Guide"](https://www.programiz.com/python-programming)
 * [Build Web Apps with Nothing but Python](https://anvil.works)
@@ -20,8 +19,11 @@ Welcome to the Learning Ressoures wiki!
 * Fluent Python (book)
 * (Many more books, ask Johan about it)
 
-## Podcasts
-* [Talk python to me](https://talkpython.fm) (more abstract, higher level stuff)
+## Audio/Video
+### Audio
+* [Podcast: Talk python to me](https://talkpython.fm) (Mostly higher level stuff, interviews etc)
+### Video
+* [Youtube-channel: Pretty Printed teaching](https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ)
 
 ## Problems/Puzzles
 * [snakify - structured exercises guiding you through learning python](https://snakify.org/en)
