@@ -20,10 +20,10 @@ Welcome to the Learning Ressoures wiki!
 * (Many more books, ask Johan about it)
 
 ## Audio/Video
-### Audio
-* [Podcast: Talk python to me](https://talkpython.fm) (Mostly higher level stuff, interviews etc)
-### Video
-* [Youtube-channel: Pretty Printed teaching](https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ)
+### Podcast
+* [Talk python to me](https://talkpython.fm) (Mostly higher level stuff, interviews etc)
+### Youtube-channel
+* [Pretty Printed teaching](https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ)
 
 ## Problems/Puzzles
 * [snakify - structured exercises guiding you through learning python](https://snakify.org/en)
@@ -38,7 +38,7 @@ Welcome to the Learning Ressoures wiki!
 * [Google Colabs (Free online Jupyter Notebooks)](http://colab.research.google.com)
 * [Codinground](http://www.tutorialspoint.com/codingground.htm)
 * [Codenvy - Cloud Workspaces For Dev Teams](https://www.codenvy.com)
-* [Pythonanywhere](Host, run, and code Python in the cloud!]https://www.pythonanywhere.com)
+* [Pythonanywhere - Host, run, and code Python in the cloud!](https://www.pythonanywhere.com)
 * [Drag and drop coding with blockly](https://hourofpython.trinket.io/from-blocks-to-code-with-trinket#/blocks/dragging-and-dropping)
 
 ## Paid online courses
