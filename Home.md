@@ -6,6 +6,7 @@ Welcome to the Learning Ressoures wiki!
 * [programiz: "Learn Python Programming - The Definitive Guide"](https://www.programiz.com/python-programming)
 * [Build Web Apps with Nothing but Python](https://anvil.works)
 * [Facebook page of ChallengeRocket with daily challenges](https://www.facebook.com/ChallengeRocket)
+* [L33tcode challenges](https://leetcode.com)
 
 ## Gamified Learning
 * [Codewars](https://www.codewars.com)
