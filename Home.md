@@ -6,7 +6,6 @@ Welcome to the Learning Ressoures wiki!
 * [programiz: "Learn Python Programming - The Definitive Guide"](https://www.programiz.com/python-programming)
 * [Build Web Apps with Nothing but Python](https://anvil.works)
 * [Facebook page of ChallengeRocket with daily challenges](https://www.facebook.com/ChallengeRocket)
-* [L33tcode challenges](https://leetcode.com)
 
 ## Gamified Learning
 * [Codewars](https://www.codewars.com)
@@ -33,6 +32,7 @@ Welcome to the Learning Ressoures wiki!
 * [Advent of Code - A challenging advent calender](https://adventofcode.com)
 * [practicepython](http://www.practicepython.org)
 * [Exercises we solved in our meetup](https://github.com/pythonistas-nl/assignments/tree/master)
+* [L33tcode challenges](https://leetcode.com)
 
 ## Online Development environments and hosting
 * [Repl.it](https://repl.it/languages/python3)
