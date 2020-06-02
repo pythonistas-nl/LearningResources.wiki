@@ -1,16 +1,17 @@
 Welcome to the Learning Ressoures wiki!
 
 ## Unsorted websites / Misc
-* [Python Tutor - VISUALIZE CODE AND GET LIVE HELP](http://pythontutor.com)
+* [Python Tutor](http://pythontutor.com) (VISUALIZE CODE AND GET LIVE HELP)
 * [Realpython Tutorials](https://realpython.com)
-* [programiz: "Learn Python Programming - The Definitive Guide"](https://www.programiz.com/python-programming)
-* [Build Web Apps with Nothing but Python](https://anvil.works)
-* [Facebook page of ChallengeRocket with daily challenges](https://www.facebook.com/ChallengeRocket)
+* [programiz](https://www.programiz.com/python-programming) ("Learn Python Programming - The Definitive Guide")
+* [anvil](https://anvil.works) (Build Web Apps with Nothing but Python)
+* [ChallengeRocket](https://www.facebook.com/ChallengeRocket) (Facebook page of ChallengeRocket with daily challenges)
 
 ## Gamified Learning
 * [Codewars](https://www.codewars.com)
 * [Codecombat](https://codecombat.com)
-* [Checkio](https://checkio.org)
+* [Checkio](https://checkio.org) (Coding games for beginners and advanced programmers where you can improve your coding skills by solving engaging challenges and fun task)
+* [Scratch](https://scratch.mit.edu) (Code/Make your own games)
 
 ## Books
 * Automate the boring stuff ([free ebook](https://automatetheboringstuff.com/))
@@ -26,21 +27,22 @@ Welcome to the Learning Ressoures wiki!
 * [Pretty Printed teaching](https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ)
 
 ## Problems/Puzzles
-* [snakify - structured exercises guiding you through learning python](https://snakify.org/en)
-* [Project Euler - Mathematical problems/challenges](https://projecteuler.net)
+* [snakify](https://snakify.org/en) (structured exercises guiding you through learning python)
+* [Project Euler](https://projecteuler.net) (Mathematical problems/challenges)
 * [w3resource Python](https://www.w3resource.com/python-exercises)
-* [Advent of Code - A challenging advent calender](https://adventofcode.com)
+* [Advent of Code](https://adventofcode.com) (A challenging advent calender)
 * [practicepython](http://www.practicepython.org)
-* [Exercises we solved in our meetup](https://github.com/pythonistas-nl/assignments/tree/master)
 * [L33tcode challenges](https://leetcode.com)
+* [Exercises we solved in our meetup](https://github.com/pythonistas-nl/assignments/tree/master)
 
 ## Online Development environments and hosting
-* [Repl.it](https://repl.it/languages/python3)
-* [Google Colabs (Free online Jupyter Notebooks)](http://colab.research.google.com)
-* [Codinground](http://www.tutorialspoint.com/codingground.htm)
-* [Codenvy - Cloud Workspaces For Dev Teams](https://www.codenvy.com)
-* [Pythonanywhere - Host, run, and code Python in the cloud!](https://www.pythonanywhere.com)
-* [Drag and drop coding with blockly](https://hourofpython.trinket.io/from-blocks-to-code-with-trinket#/blocks/dragging-and-dropping)
+* [Repl.it](https://repl.it/languages/python3) (Python Online Compiler, IDE, Editor, Interpreter and REPL. Code, collaborate, compile, run, share, and deploy Python online from your browser)
+* [Google Colabs](http://colab.research.google.com) (Free online Jupyter Notebooks)
+* [Codinground](http://www.tutorialspoint.com/codingground.htm) (Free online IDE and Terminal)
+* [Codenvy](https://www.codenvy.com) (Cloud Workspaces For Dev Teams)
+* [Pythonanywhere](https://www.pythonanywhere.com) (Host, run, and code Python in the cloud!)
+* [blockly](https://hourofpython.trinket.io/from-blocks-to-code-with-trinket#/blocks/dragging-and-dropping) (Drag and drop coding)
+* [SNAP!](https://snap.berkeley.edu) (Visual/Block-based coding)
 
 ## Paid online courses
 * [prettyprinted video courses](http://prettyprinted.com)
