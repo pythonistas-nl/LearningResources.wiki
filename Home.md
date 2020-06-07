@@ -6,6 +6,7 @@ Welcome to the Learning Ressoures wiki!
 * [programiz](https://www.programiz.com/python-programming) ("Learn Python Programming - The Definitive Guide")
 * [anvil](https://anvil.works) (Build Web Apps with Nothing but Python)
 * [ChallengeRocket](https://www.facebook.com/ChallengeRocket) (Facebook page of ChallengeRocket with daily challenges)
+* [Introduction to Python for Physicists](https://gitlab.tudelft.nl/python-for-applied-physics/practicum-lecture-notes) (TU Delft course)
 
 ## Gamified Learning
 * [Codewars](https://www.codewars.com)
